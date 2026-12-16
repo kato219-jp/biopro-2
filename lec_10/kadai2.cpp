@@ -19,7 +19,7 @@ int Nextstate(int x,int y,vector<vector<int>> &Board){
     }
 
     if(Board[x][y]==0 && Count_1==3){
-        return 0;
+        return 1;
     }
     else if(Board[x][y]==1 && (Count_1==2 || Count_1==3)){
         return 1;
@@ -30,21 +30,33 @@ int Nextstate(int x,int y,vector<vector<int>> &Board){
 }
 
 int main(void){
-Board[5][4]=1;
-Board[5][5]=1;
-Board[5][6]=1;
+    Board[5][4]=1;
+    Board[5][5]=1;
+    Board[5][6]=1;
+
+    vector<vector<int>> Next_Board(20, vector<int>(20, 0));
     for(int t=0;t<100;t++){
+        system("clear");
         for(int i=0;i<20;i++){
             for(int j=0;j<20;j++){
-                Board[i][j]=Nextstate(i,j,Board);
-                cout<<Board[i][j];
+                Next_Board[i][j]=Nextstate(i,j,Board);
             }
-        cout<<endl;
         }
-    usleep(100000);
-    system("clear");
+        Board=Next_Board;
+
+        for(int i=0;i<20;i++){
+            for(int j=0;j<20;j++){
+                if(Board[i][j]==1){
+                    cout<<"#";
+                }
+                else{
+                    cout<<" ";
+                }
+            }
+            cout<<endl;
+        }
+        usleep(100000); 
     }
 
-    
     return 0;
 }//まだ途中の段階です
