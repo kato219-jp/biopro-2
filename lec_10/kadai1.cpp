@@ -25,7 +25,6 @@ int main(void){
     
     int n;
     cin>>n;
-
     vector<int> binary_rule=Make_binary(n);
     string filename = "rule" + to_string(n) + ".txt";
     ofstream fout(filename);
@@ -69,7 +68,6 @@ int main(void){
         }
         Cell=Next_Cell;
     }
-
     fout.close();
             
     return 0;

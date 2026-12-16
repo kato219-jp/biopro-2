@@ -57,6 +57,6 @@ int main(void){
         }
         usleep(100000); 
     }
-
+    
     return 0;
 }//まだ途中の段階です
