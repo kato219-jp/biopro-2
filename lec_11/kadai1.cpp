@@ -50,7 +50,7 @@ int Nextstate(int x,int y,vector<vector<int>> &Board,
 int main(void){
     vector<vector<int>> Next_Board(50, vector<int>(50, S));
     
-    ofstream fout("SIR rate.csv");
+    ofstream fout("SIR rate.csv");//fileの作成
     fout<<"Step,S(%),I(%),R(%)"<<endl;
 
     random_device rnd;

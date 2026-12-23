@@ -35,6 +35,7 @@ int main(void){
     cout<<"1：ブリンカー　2：グライダー"<<endl;
     cin>>n;
     bool x=false;
+    
     while(!x){
         if(n==1){
             Board[5][4]=1;
