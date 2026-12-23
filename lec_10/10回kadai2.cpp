@@ -56,7 +56,6 @@ int main(void){
         }
     }
     
-
     vector<vector<int>> Next_Board(20, vector<int>(20, 0));
     for(int t=0;t<100;t++){
         system("clear");

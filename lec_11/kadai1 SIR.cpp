@@ -90,7 +90,7 @@ int main(void){
      <<static_cast<double>(Count_S)/2500*100<<","
      <<static_cast<double>(Count_I)/2500*100<<","
      <<static_cast<double>(Count_R)/2500*100
-     <<endl;
+     <<endl;//初期盤面の割合をファイルに入力
     
     while(Count_I!=0){//Iが0個になったら終了
         for(int i=0;i<50;i++){
