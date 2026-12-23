@@ -30,9 +30,31 @@ int Nextstate(int x,int y,vector<vector<int>> &Board){
 }
 
 int main(void){
-    Board[5][4]=1;
-    Board[5][5]=1;
-    Board[5][6]=1;
+    int n;
+    cout<<"モードを選択してください"<<endl;
+    cout<<"1：ブリンカー　2：グライダー"<<endl;
+    cin>>n;
+    bool x=false;
+    while(!x){
+        if(n==1){
+            Board[5][4]=1;
+            Board[5][5]=1;
+            Board[5][6]=1;
+            x=true;
+        }else if(n==2){
+            Board[0][1]=1;
+            Board[1][2]=1;
+            Board[2][0]=1;
+            Board[2][1]=1;
+            Board[2][2]=1;
+            x=true;
+        }else{
+            cout<<"もう一度数字を選択してください"<<endl;
+            cout<<"1：ブリンカー　2：グライダー"<<endl;
+            cin>>n;
+        }
+    }
+    
 
     vector<vector<int>> Next_Board(20, vector<int>(20, 0));
     for(int t=0;t<100;t++){
@@ -56,7 +78,6 @@ int main(void){
             cout<<endl;
         }
         usleep(100000); 
-    }
-    
+    }   
     return 0;
-}//まだ途中の段階です
+}
